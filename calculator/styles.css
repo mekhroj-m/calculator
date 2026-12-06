@@ -24,13 +24,24 @@ body{
     border-radius: 5%;
 }
 
-button{
+#basicBtn{
     width: 45px;
     height: 45px;
     border: none;
     border-radius: 50%;
     color: white;
     background-color: hsl(39, 100%, 50%);
+    font-size: 20px;
+    margin: 5px;
+}
+
+#goodBtns{
+    background-color: gray;
+     width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    color: white;
     font-size: 20px;
     margin: 5px;
 }
